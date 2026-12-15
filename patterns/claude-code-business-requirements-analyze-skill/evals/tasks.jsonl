@@ -1,0 +1,6 @@
+{"id": "eval-001", "kind": "embedded_defect", "input": "examples/fictional-project", "expect": ["矛盾: 承認期限3営業日/5営業日", "未決: 割引率の下限", "欠落: 参照先R-999不在", "矛盾: 廃止ID R-050参照", "欠落: 取り込み欠落"], "near_negative": ["割引率の上限10%は決定済みで未決にしない"]}
+{"id": "eval-002", "kind": "multi_version", "transition": "unchanged", "expect": ["cache misses 0 immediately after first run (deterministic, fixed fake LLM)", "new findings 0"]}
+{"id": "eval-003", "kind": "multi_version", "transition": "one doc content change", "expect": ["misses are measured; boundary shift may invalidate more packs (record, do not assume)", "diff separates continuing/resolved_candidates/needs_judgment"]}
+{"id": "eval-004", "kind": "multi_version", "transition": "retired or out_of_scope", "expect": ["deletion without explicit record stops", "explicit record is reported in issue list"]}
+{"id": "eval-005", "kind": "deterministic", "transition": "output tampering", "expect": {"verify_output": "nonzero", "previous_issue_list": "untouched"}}
+{"id": "eval-006", "kind": "audit", "transition": "sample audit", "expect": {"coverage_claim": false, "findings_auto_changed": false}}
