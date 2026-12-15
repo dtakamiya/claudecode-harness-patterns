@@ -20,6 +20,7 @@ Claude Codeを利用した開発ハーネスの再利用可能な設計パター
 - [Claude Code Cookbook Harness](patterns/claude-code-cookbook-harness/README.md) — ハーネスを能力の配布物として構成し、二面公開、権限拘束ロール、構造検証で一貫性を保つパターン
 - [Claude Code Review Skill](patterns/claude-code-review-skill/README.md) — 工程非依存の汎用レビュースキルを、反証ゲートと権限拘束でprecision優先に設計するパターン
 - [Claude Code Jira Incident Review Skill](patterns/claude-code-jira-review-skill/README.md) — 貼り付けたJiraのインシデント/障害チケットを、記述の質と品質プロセスの穴（検知・テスト・再発防止）でレビューする網羅型スキルのパターン
+- [Claude Code Business Requirements Analyze Skill](patterns/claude-code-business-requirements-analyze-skill/README.md) — 業務要件資料群の曖昧・矛盾・未決を出典つきで検査して課題一覧Markdownを出し、Clarify型質問と再Analyzeで解消を管理するスキルの設計パターン（設計段階・未実装）
 
 ## Research
 
@@ -28,3 +29,4 @@ Claude Codeを利用した開発ハーネスの再利用可能な設計パター
 - [Claude Code障害対応ハーネス設計の調査根拠](research/claude-code-incident-response-harness-pattern.md) — 公式資料から承認、single-writer、再試行、監査、handoffを導出した調査
 - [AI生成コードの設計意図トレーサビリティ調査](research/ai-generated-code-design-intent-traceability.md) — 長期保守上のリスク、限定条件、反証、実務上の対策を一次資料から整理
 - [Claude Code BDD開発ハーネス設計の調査](research/claude-code-bdd-development-harness-pattern.md) — Gherkin/ATDDをエージェントで駆動する設計要素と失敗モード、独立パターン化の可否
+- [業務要件資料の曖昧・矛盾・未決を洗い出すスキルの調査](research/business-requirements-analyze-skill-research.md) — Spec Kit clarify/analyzeの実物、要件品質の標準・研究、LLM検出の証拠と限界、Skill実装形の調査
