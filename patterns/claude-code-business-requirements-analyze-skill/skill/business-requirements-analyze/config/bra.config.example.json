@@ -1,0 +1,82 @@
+{
+  "schema_version": "1",
+  "input_store_dir": "input-store",
+  "allowed_doc_classes": [
+    "approved-internal"
+  ],
+  "approved_acquisition_refs": [
+    "manual-drop"
+  ],
+  "input_retention_days": 365,
+  "run_input_char_budget": 200000,
+  "pack_max_chars": 20000,
+  "batch_max_packs": 4,
+  "min_quote_chars": 4,
+  "max_quote_chars": 300,
+  "id_patterns": [
+    {
+      "name": "requirement",
+      "regex": "R-[0-9]{3}",
+      "kind": "requirement"
+    },
+    {
+      "name": "interface",
+      "regex": "IF-[0-9]{3}",
+      "kind": "if"
+    }
+  ],
+  "conditional_pass_policy": "not_accepted",
+  "conditional_pass_policy_ref": null,
+  "git_managed_exception_ref": null,
+  "llm_result_cache_enabled": true,
+  "suppression_max_days": 90,
+  "deferred_max_days": 90,
+  "full_reanalyze_interval_days": 30,
+  "execution": {
+    "mode": "subagents",
+    "max_parallel": 4,
+    "passes": {
+      "1": {
+        "requested_model": "opus",
+        "effort": null,
+        "effort_reason": null,
+        "declared_actual_model": null,
+        "declared_effective_effort": null,
+        "evaluation_ref": null
+      },
+      "2": {
+        "requested_model": "opus",
+        "effort": null,
+        "effort_reason": null,
+        "declared_actual_model": null,
+        "declared_effective_effort": null,
+        "evaluation_ref": null
+      },
+      "3": {
+        "requested_model": "opus",
+        "effort": null,
+        "effort_reason": null,
+        "declared_actual_model": null,
+        "declared_effective_effort": null,
+        "evaluation_ref": null
+      },
+      "CS": {
+        "requested_model": "opus",
+        "effort": null,
+        "effort_reason": null,
+        "declared_actual_model": null,
+        "declared_effective_effort": null,
+        "evaluation_ref": null
+      },
+      "AUDIT": {
+        "requested_model": "opus",
+        "effort": null,
+        "effort_reason": null,
+        "declared_actual_model": null,
+        "declared_effective_effort": null,
+        "evaluation_ref": null
+      }
+    }
+  },
+  "audit_sample_fragments": 20
+}

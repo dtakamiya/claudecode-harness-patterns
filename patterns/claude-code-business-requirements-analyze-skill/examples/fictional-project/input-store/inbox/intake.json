@@ -1,0 +1,207 @@
+{
+  "acquisition": {
+    "acquisition_ref": "manual-drop",
+    "acquired_at": "2026-12-16T09:00:00+09:00",
+    "acquired_by_role": "業務担当"
+  },
+  "documents": [
+    {
+      "doc_id": "REQ-LIST",
+      "title": "架空のREQ-LIST",
+      "purpose": "検査用サンプル",
+      "audience": [
+        "業務担当"
+      ],
+      "version": "v1.0",
+      "date": "2026-12-01",
+      "doc_status": "approved",
+      "effective_from": null,
+      "doc_type": "requirements",
+      "authoritative": "unknown",
+      "priority": null,
+      "doc_class": "approved-internal",
+      "scope": "in_scope",
+      "scope_reason": null,
+      "owner_role": "業務担当",
+      "source_ref": "manual-drop:REQ-LIST",
+      "source_version": "v1.0",
+      "original_file": "REQ-LIST.original.txt",
+      "converted_file": "REQ-LIST.md",
+      "converter": {
+        "name": "manual",
+        "version": "1",
+        "config_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "attestation": {
+        "faithful": true,
+        "anchors_added": true,
+        "additions_marked": true,
+        "gaps_recorded": true
+      },
+      "original_encoding": "utf-8",
+      "source_format": "md",
+      "attachments": [],
+      "unsupported": [],
+      "locators": {
+        "REQ-LIST#r001": {
+          "file": "REQ-LIST.original.txt",
+          "heading_or_lines": "r001"
+        },
+        "REQ-LIST#r002": {
+          "file": "REQ-LIST.original.txt",
+          "heading_or_lines": "r002"
+        },
+        "REQ-LIST#r003": {
+          "file": "REQ-LIST.original.txt",
+          "heading_or_lines": "r003"
+        }
+      }
+    },
+    {
+      "doc_id": "FLOW",
+      "title": "架空のFLOW",
+      "purpose": "検査用サンプル",
+      "audience": [
+        "業務担当"
+      ],
+      "version": "v1.0",
+      "date": "2026-12-01",
+      "doc_status": "approved",
+      "effective_from": null,
+      "doc_type": "flow",
+      "authoritative": "unknown",
+      "priority": null,
+      "doc_class": "approved-internal",
+      "scope": "in_scope",
+      "scope_reason": null,
+      "owner_role": "業務担当",
+      "source_ref": "manual-drop:FLOW",
+      "source_version": "v1.0",
+      "original_file": "FLOW.original.txt",
+      "converted_file": "FLOW.md",
+      "converter": {
+        "name": "manual",
+        "version": "1",
+        "config_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "attestation": {
+        "faithful": true,
+        "anchors_added": true,
+        "additions_marked": true,
+        "gaps_recorded": true
+      },
+      "original_encoding": "utf-8",
+      "source_format": "md",
+      "attachments": [],
+      "unsupported": [],
+      "locators": {
+        "FLOW#f001": {
+          "file": "FLOW.original.txt",
+          "heading_or_lines": "f001"
+        },
+        "FLOW#f002": {
+          "file": "FLOW.original.txt",
+          "heading_or_lines": "f002"
+        }
+      }
+    },
+    {
+      "doc_id": "GLOSSARY",
+      "title": "架空のGLOSSARY",
+      "purpose": "検査用サンプル",
+      "audience": [
+        "業務担当"
+      ],
+      "version": "v1.0",
+      "date": "2026-12-01",
+      "doc_status": "approved",
+      "effective_from": null,
+      "doc_type": "glossary",
+      "authoritative": "unknown",
+      "priority": null,
+      "doc_class": "approved-internal",
+      "scope": "in_scope",
+      "scope_reason": null,
+      "owner_role": "業務担当",
+      "source_ref": "manual-drop:GLOSSARY",
+      "source_version": "v1.0",
+      "original_file": "GLOSSARY.original.txt",
+      "converted_file": "GLOSSARY.md",
+      "converter": {
+        "name": "manual",
+        "version": "1",
+        "config_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "attestation": {
+        "faithful": true,
+        "anchors_added": true,
+        "additions_marked": true,
+        "gaps_recorded": true
+      },
+      "original_encoding": "utf-8",
+      "source_format": "md",
+      "attachments": [],
+      "unsupported": [],
+      "locators": {
+        "GLOSSARY#g001": {
+          "file": "GLOSSARY.original.txt",
+          "heading_or_lines": "g001"
+        }
+      }
+    },
+    {
+      "doc_id": "IF-LIST",
+      "title": "架空のIF-LIST",
+      "purpose": "検査用サンプル",
+      "audience": [
+        "業務担当"
+      ],
+      "version": "v1.0",
+      "date": "2026-12-01",
+      "doc_status": "approved",
+      "effective_from": null,
+      "doc_type": "if_list",
+      "authoritative": "unknown",
+      "priority": null,
+      "doc_class": "approved-internal",
+      "scope": "in_scope",
+      "scope_reason": null,
+      "owner_role": "業務担当",
+      "source_ref": "manual-drop:IF-LIST",
+      "source_version": "v1.0",
+      "original_file": "IF-LIST.original.txt",
+      "converted_file": "IF-LIST.md",
+      "converter": {
+        "name": "manual",
+        "version": "1",
+        "config_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "attestation": {
+        "faithful": true,
+        "anchors_added": true,
+        "additions_marked": true,
+        "gaps_recorded": true
+      },
+      "original_encoding": "utf-8",
+      "source_format": "md",
+      "attachments": [],
+      "unsupported": [],
+      "locators": {
+        "IF-LIST#if001": {
+          "file": "IF-LIST.original.txt",
+          "heading_or_lines": "if001"
+        }
+      }
+    }
+  ],
+  "retired_ids": [
+    {
+      "id": "R-050",
+      "kind": "requirement",
+      "retired_on": "2026-11-01",
+      "replaced_by": null,
+      "source_anchor": "REQ-LIST#r003",
+      "confirmed_by_role": "業務担当"
+    }
+  ]
+}
