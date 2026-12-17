@@ -30,6 +30,8 @@ cronや定期タスクで無人ループとして動かす場合は、[Loop Guar
 
 工程管理のない場面（単発PR、他リポジトリ、コミット前の自己チェック）でのレビューは、[Review Skill](claude-code-review-skill/README.md)を使う。反証ゲートでprecisionを担保し、設計上コードを変更しない。Development HarnessのPHASE-9レビューエージェントとは適用レイヤが異なるため、こちらが既存の2軸Reviewを置き換えることはない。
 
+GitLab MR で公式 Claude Code レビューを使う場合は、[Claude Code GitLab Review Wrapper](claude-code-gitlab-review-wrapper/README.md)（設計段階・未実装）を見てください。Review Skill が工程非依存の汎用 diff レビュー本体であるのに対し、こちらはレビュー本体を作らず、公式ローカル `/code-review` のテキスト出力を正規化して、diff の該当行へインライン thread として投稿し、対応者のコメントと実際の修正内容の照合を経てからでないと閉じない状態管理と、除外監査の記録を担う連携層です。公式 `--comment` が GitLab では単一 note になる部分を補うもので、Scheduled Refactoring Harness の credential 分離と Outer Loop Closure の `NOT_RUN` 規約を前提にします。実 GitLab 環境での検証と効果測定は未実施であり、導入は Phase 0 の実測と影の記録実験から始める設計です。
+
 インシデント/障害の**チケット記述**そのものをレビューしたい場合（PIR会議前、チケットクローズ前のセルフチェック）は、[Jira Incident Review Skill](claude-code-jira-review-skill/README.md)を使う。貼り付けたチケット本文だけを対象に、必須フィールド・タイムライン・根本原因・アクションアイテムの質と、すり抜け工程や再発防止の実効性という品質プロセスの穴を、チェックリスト全項目に合否を付けて指摘する。Incident Response Harnessが対応中の進行を担うのに対し、こちらは事後のチケット品質に限る。
 
 ## 参考資料
