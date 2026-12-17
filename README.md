@@ -21,6 +21,7 @@ Claude Codeを利用した開発ハーネスの再利用可能な設計パター
 - [Claude Code Review Skill](patterns/claude-code-review-skill/README.md) — 工程非依存の汎用レビュースキルを、反証ゲートと権限拘束でprecision優先に設計するパターン
 - [Claude Code Jira Incident Review Skill](patterns/claude-code-jira-review-skill/README.md) — 貼り付けたJiraのインシデント/障害チケットを、記述の質と品質プロセスの穴（検知・テスト・再発防止）でレビューする網羅型スキルのパターン
 - [Claude Code Business Requirements Analyze Skill](patterns/claude-code-business-requirements-analyze-skill/README.md) — 業務要件資料群の曖昧・矛盾・未決を出典つきで検査して課題一覧Markdownを出し、Clarify型質問と再Analyzeで解消を管理するスキルの設計パターン（設計段階・未実装）
+- [Claude Code GitLab Review Wrapper](patterns/claude-code-gitlab-review-wrapper/README.md) — 公式ローカル `/code-review` を薄くラップし、GitLab MR で指摘ごとのインライン thread と、対応コメントと実修正の照合を経る無言クローズのないクローズ管理を、決定的スクリプトと監査記録で担保するパターン（設計段階・未実装）
 
 ## Research
 
